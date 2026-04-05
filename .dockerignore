@@ -1,0 +1,46 @@
+# Docker ignore file for PC Components API
+
+# .NET related
+*.user
+*.userosscache
+*.sln.docstates
+**/[obj]/**
+**/[bin]/**
+**/*.user
+**/*.userosscache
+**/*.sln.docstates
+**/node_modules/
+
+# Git related
+.git
+.gitignore
+.gitattributes
+
+# Documentation
+README.md
+*.md
+!README.md
+
+# IDE related
+.vscode
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Test related
+**/[Test]/**
+**/[tests]/**
+
+# Logs
+*.log
+*.npmlog
+*~
+*.tgz
+
+# Environment files
+.env
+.env.local
+.env.*.local
